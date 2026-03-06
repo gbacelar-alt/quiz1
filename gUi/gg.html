@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soberano Quiz | SPFC</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="circles">
+        <div class="circle c1"></div>
+        <div class="circle c2"></div>
+    </div>
+
+    <main class="quiz-card">
+        <header>
+            <div class="stats-top">
+                <span id="progress-badge"><i class="fas fa-list-ol"></i> <span id="progress-text">1/10</span></span>
+                <div id="timer-box">
+                    <i class="fas fa-clock"></i> <span id="seconds">10</span>s
+                </div>
+            </div>
+            <div class="bar-container">
+                <div id="progress-bar"></div>
+            </div>
+        </header>
+
+        <section id="quiz-body">
+            <h2 id="question-text">Preparando o MorumBIS...</h2>
+            <div id="options-container" class="options-grid"></div>
+        </section>
+
+        <footer>
+            <div id="feedback-msg"></div>
+            <button id="next-btn" class="btn-primary hidden">
+                Próximo <i class="fas fa-chevron-right"></i>
+            </button>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
